@@ -1,5 +1,5 @@
 <!-- Logo -->
-<img src="frontend/src/assets/img/LogoProyecto.png">
+<img src="assets/img/LogoProyecto.png">
   
 # 🏥MyDoctorApp - c17-56-T-Java
 My Doctor App es una solución innovadora para gestionar citas médicas de manera sencilla y personalizada. Desde reservar citas hasta administrar recetas, nuestra plataforma conecta a pacientes con médicos en diversas especialidades. Para médicos, proporcionamos una herramienta centralizada para gestionar agendas, acceder a registros de pacientes y crear recetas digitales de forma eficiente.
@@ -7,7 +7,7 @@ My Doctor App es una solución innovadora para gestionar citas médicas de maner
 ### 🏭 Industría o rubro: Health Tech
 
 <!-- Mockup -->
-<img src="frontend/src/assets/img/Mockup.png">
+<img src="assets/img/Mockup.png">
 
 ## 👥 Colaboradores:
 
